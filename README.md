@@ -1,109 +1,179 @@
-# Smart Office IoT Network - Cisco Packet Tracer
+# 🏢 Smart Office IoT Network
 
-A Smart Office IoT Network designed and simulated using Cisco Packet
-Tracer. The project demonstrates enterprise networking concepts including
-VLANs, trunking, Inter-VLAN routing, OSPF, DHCP, DNS, network services,
-ACL-based security, and IoT device integration.
+A Smart Office network designed and simulated using **Cisco Packet Tracer**.
+This project demonstrates practical networking concepts including VLANs,
+inter-VLAN routing, DHCP, DNS, OSPF, ACLs, and IoT integration.
 
-## 📌 Overview
+## 📌 Project Overview
 
-The Smart Office IoT Network is a network simulation project that
-represents a structured office environment with multiple departments,
-network devices, servers, and IoT devices.
+The Smart Office IoT Network simulates a modern office network where
+different departments, servers, users, and smart IoT devices are connected
+through a structured and segmented network.
 
-The network is designed using VLAN-based segmentation to separate
-different departments and control communication between network segments.
+The network is designed to provide:
 
-Inter-VLAN routing is implemented to allow controlled communication
-between VLANs, while OSPF provides dynamic routing between routers.
+- Logical network segmentation using VLANs
+- Communication between different VLANs
+- Dynamic routing using OSPF
+- Automatic IP configuration using DHCP
+- DNS-based name resolution
+- Network service availability
+- Access control using ACLs
+- Integration of IoT devices into the office network
 
-The project also includes network services such as DHCP, DNS, Web, and
-Email services. Access Control Lists (ACLs) are used to demonstrate
-basic network traffic control and security.
-
-IoT devices are integrated into the network to demonstrate how smart
-devices can communicate within a modern office network.
+The project was developed as a practical networking project to understand
+how enterprise and IoT networks can be designed, configured, and
+troubleshot.
 
 ## 🎯 Objectives
 
-The main objectives of this project are:
-
-- Design and simulate a Smart Office network
-- Implement VLAN-based network segmentation
-- Configure trunk connections between switches
-- Implement Inter-VLAN routing
-- Configure OSPF for dynamic routing
-- Configure DHCP for automatic IP address assignment
+- Design a structured Smart Office network
+- Configure VLANs for network segmentation
+- Configure trunk links between switches
+- Implement inter-VLAN communication
+- Configure OSPF dynamic routing
+- Configure DHCP services
 - Configure DNS services
-- Configure Web services
-- Configure Email services
-- Implement ACL-based traffic control
-- Integrate IoT devices into the network
-- Test communication between different network segments
-- Understand practical enterprise networking concepts
+- Implement basic network access control
+- Connect and configure IoT devices
+- Test connectivity between network devices
+- Practice Cisco networking and troubleshooting
 
-## 🏢 Smart Office Network
+## 🏗️ Network Architecture
 
-The simulated network represents a modern office environment containing
-multiple departments and network resources.
-
-The network can include:
-
-- Administrative users
-- Staff users
-- Management users
-- Servers
-- IoT devices
-- Network infrastructure
-- Wireless devices
-
-VLANs are used to logically separate these different groups.
-
-## ✨ Key Features
-
-### 1. VLAN Segmentation
-
-VLANs are used to divide the network into separate logical networks.
-
-VLAN segmentation provides:
-
-- Better network organization
-- Reduced broadcast domains
-- Improved security
-- Department-level separation
-- Better traffic management
-
-Each department can operate within its own VLAN while communication
-between VLANs can be controlled through Layer 3 routing.
-
----
-
-### 2. 802.1Q Trunking
-
-Trunk links are used to carry traffic from multiple VLANs between
-network devices.
-
-802.1Q trunking allows multiple VLANs to share a single physical
-connection while keeping their traffic logically separated.
-
----
-
-### 3. Inter-VLAN Routing
-
-Inter-VLAN routing is implemented to allow communication between
-different VLANs when required.
-
-The routing process allows devices in different departments to
-communicate while maintaining VLAN-based network segmentation.
-
-General communication flow:
+The network consists of routers, switches, end devices, servers, and
+IoT devices.
 
 ```text
-VLAN 10
-   │
-   │
-   ▼
-Layer 3 Routing
-   │
-   ▼
-VLAN 20
+                         ┌──────────────┐
+                         │    Router    │
+                         └──────┬───────┘
+                                │
+                         ┌──────▼───────┐
+                         │ Core Switch  │
+                         └──────┬───────┘
+                                │
+              ┌─────────────────┼─────────────────┐
+              │                 │                 │
+        ┌─────▼─────┐     ┌─────▼─────┐     ┌────▼─────┐
+        │  Switch 1 │     │  Switch 2 │     │ Servers  │
+        └─────┬─────┘     └─────┬─────┘     └──────────┘
+              │                 │
+        ┌─────┼─────┐     ┌─────┼─────┐
+        │     │     │     │     │     │
+       VLAN  VLAN  VLAN  VLAN  VLAN  IoT
+
+The diagram represents the general architecture. The actual topology
+is available in the Cisco Packet Tracer file.
+
+🌐 Networking Concepts
+VLANs
+
+VLANs are used to logically separate different departments and network
+segments.
+
+Benefits include:
+
+Reduced broadcast domains
+Better organization
+Improved security
+Easier network management
+Trunking
+
+802.1Q trunking is used to carry traffic from multiple VLANs between
+network devices.
+
+Inter-VLAN Routing
+
+Inter-VLAN routing allows authorized communication between different
+VLANs through Layer 3 routing.
+
+OSPF
+
+Open Shortest Path First (OSPF) is used for dynamic routing between
+routers.
+
+It allows routers to dynamically exchange routing information and
+select suitable paths through the network.
+
+DHCP
+
+DHCP automatically provides network configuration to client devices,
+including:
+
+IP address
+Subnet mask
+Default gateway
+DNS server
+DNS
+
+DNS provides hostname-to-IP address resolution for configured network
+services.
+
+ACL
+
+Access Control Lists are used to control and filter network traffic
+between selected network segments.
+
+IoT
+
+IoT devices are integrated into the network to demonstrate smart-office
+connectivity and communication.
+
+Examples may include:
+
+Smart lights
+Sensors
+Smart doors
+Security devices
+Other connected office devices
+🛠️ Technologies & Tools
+Cisco Packet Tracer
+Cisco Routers
+Cisco Switches
+IPv4
+VLAN
+802.1Q Trunking
+Inter-VLAN Routing
+OSPF
+DHCP
+DNS
+ACL
+IoT Networking
+📊 Network Services
+
+The simulated network can provide services such as:
+
+Service	Purpose
+DHCP	Automatic IP configuration
+DNS	Name resolution
+HTTP	Web service
+Email	Internal email communication
+OSPF	Dynamic routing
+ACL	Traffic control
+🧪 Testing & Verification
+
+The network was tested using connectivity and Cisco Packet Tracer
+verification tools.
+
+Connectivity
+ping <destination-ip>
+VLAN Verification
+show vlan brief
+Trunk Verification
+show interfaces trunk
+Routing Table
+show ip route
+OSPF Verification
+show ip ospf neighbor
+
+The following areas should be verified:
+
+Device-to-gateway connectivity
+Inter-VLAN connectivity
+Router-to-router connectivity
+DHCP address assignment
+DNS resolution
+Server accessibility
+ACL behavior
+IoT device connectivity
