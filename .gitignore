@@ -1,0 +1,27 @@
+# Cisco Packet Tracer temporary files
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
+
+# Linux temporary files
+*~
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# General temporary files
+*.cache
+*.orig
